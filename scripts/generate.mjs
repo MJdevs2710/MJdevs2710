@@ -1,8 +1,9 @@
 #!/usr/bin/env node
-// Draws the two animated profile images from your GitHub contribution calendar:
+// Draws the animated profile images from your GitHub contribution calendar:
 //   dist/batcave.svg  - bat cave header: cinematic (scripts/cinematic.mjs) or, with
 //                       "style": "pixel" in theme.config.json, pixel art (scripts/batcave.mjs)
 //   dist/skyline.svg  - 3D night skyline with a web-slinger (scripts/skyline.mjs)
+//   dist/activity.svg - activity overview quadrant + commits and PRs over time (scripts/activity.mjs)
 // No dependencies. Needs Node 18+.
 //   GITHUB_TOKEN set  -> real data for GITHUB_USER (or config.username)
 //   no token / --demo -> random demo data, handy for previewing locally
@@ -13,6 +14,7 @@ import { rng } from './lib.mjs';
 import { skyline } from './skyline.mjs';
 import { batcave } from './batcave.mjs';
 import { cinematicCave } from './cinematic.mjs';
+import { activity, getActivity, demoActivity } from './activity.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const cfg = JSON.parse(readFileSync(join(ROOT, 'theme.config.json'), 'utf8'));
@@ -59,4 +61,6 @@ mkdirSync(OUT, { recursive: true });
 writeFileSync(join(OUT, 'skyline.svg'), skyline(cal, USER));
 const cave = cfg.style === 'pixel' ? batcave : cinematicCave;
 writeFileSync(join(OUT, 'batcave.svg'), cave(cal, cfg, USER));
+const act = DEMO ? demoActivity() : await getActivity(USER, process.env.GITHUB_TOKEN);
+writeFileSync(join(OUT, 'activity.svg'), activity(act, USER));
 console.log(`${DEMO ? 'demo' : USER}: ${cal.total} contributions, ${cal.weeks.length} weeks -> ${OUT}`);

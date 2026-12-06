@@ -138,6 +138,10 @@ Systemic-risk simulation for financial networks.
   <img src="https://streak-stats.demolab.com?user=MJdevs2710&hide_border=true&background=0b0f1a&ring=e23636&fire=ffd43b&currStreakNum=ffffff&sideNums=ffd43b&currStreakLabel=ffd43b&sideLabels=c9d4f2&dates=8f9cc6&stroke=1f2a44" height="165" alt="Contribution streak"/>
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MJdevs2710/MJdevs2710/output/activity.svg" width="100%" alt="Activity overview (share of commits, pull requests, issues and code review) and weekly commits and pull requests"/>
+</p>
+
 ---
 
 <details>
