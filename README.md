@@ -21,8 +21,8 @@
 ## 🦇 Who's in the cave
 
 - 🏆 **12× Hackathon Winner**, including the **OpenAI Codex** hackathon
-- 💼 Developer at **Sitepace**
-- 🛠️ Previously SDE at **Smowcode** and DB Engineer at **Datalis**
+
+- 🛠️ Previously SDE at **Smowcode** , DB Engineer at **Datalis** and Developer at **Sitepace**
 - 🌃 Mostly ships after dark. Ask me about **full-stack products, AI agents and hackathons**
 - 📫 Signal me at **mokshjhaveri554@gmail.com**
 
