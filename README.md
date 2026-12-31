@@ -6,10 +6,10 @@
 </p>
 
 <h1 align="center">Hi 👋, I'm Moksh Jhaveri</h1>
-<h3 align="center">Developer · Full-Stack · AI, from Mumbai, India</h3>
+<h3 align="center">Full-Stack · AI · Open Source, from Mumbai, India</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&duration=2600&pause=900&color=FFD43B&center=true&vCenter=true&width=640&lines=Developer+%40+Sitepace;12x+Hackathon+Winner;OpenAI+Codex+Hackathon+Winner;Ex-SDE+%40+Smowcode;Ex-DB+Engineer+%40+Datalis" alt="Developer @ Sitepace · 12x Hackathon Winner · OpenAI Codex Hackathon Winner"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&duration=2600&pause=900&color=FFD43B&center=true&vCenter=true&width=640&lines=Open-Source+Contributor;12x+Hackathon+Winner;OpenAI+Codex+Hackathon+Winner;Ex-Developer+%40+Sitepace;Ex-SDE+%40+Smowcode;Ex-DB+Engineer+%40+Datalis" alt="Open-Source Contributor · 12x Hackathon Winner · OpenAI Codex Hackathon Winner"/>
 </p>
 
 <p align="center">
@@ -21,25 +21,44 @@
 ## 🦇 Who's in the cave
 
 - 🏆 **12× Hackathon Winner**, including the **OpenAI Codex** hackathon
-
-- 🛠️ Previously SDE at **Smowcode** , DB Engineer at **Datalis** and Developer at **Sitepace**
+- 🌐 **Open-source contributor** to Optics Framework, OpenPrinting CUPS and Kubeflow
+- 🛠️ Previously Developer at **Sitepace**, SDE at **Smowcode** and DB Engineer at **Datalis**
 - 🌃 Mostly ships after dark. Ask me about **full-stack products, AI agents and hackathons**
 - 📫 Signal me at **mokshjhaveri554@gmail.com**
+
+## 🌐 Beyond the cave: open source
+
+<p align="center">
+  <a href="https://github.com/search?q=author%3AMJdevs2710+type%3Apr+is%3Amerged+-user%3AMJdevs2710&type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=author%3AMJdevs2710%20type%3Apr%20is%3Amerged%20-user%3AMJdevs2710&label=merged%20PRs&style=for-the-badge&color=E23636&labelColor=0B0F1A" alt="Pull requests merged into other people's projects"/></a>
+</p>
+
+| Project | What I shipped | PRs |
+|---|---|---|
+| **[Optics Framework](https://github.com/mozarkai/optics-framework)**<br/>Test automation for mobile, web and TV | **Get Logs:** browser, Android and iOS logs from a live test session ([#1493](https://github.com/mozarkai/optics-framework/pull/1493), [#1591](https://github.com/mozarkai/optics-framework/pull/1591), [#1656](https://github.com/mozarkai/optics-framework/pull/1656))<br/>**Set Network:** take a device or browser offline mid-test ([#1708](https://github.com/mozarkai/optics-framework/pull/1708))<br/>**Windows OCR** engine ([#1595](https://github.com/mozarkai/optics-framework/pull/1595))<br/>**Security:** keep secrets out of test records, and other apps' logs away from remote callers ([#1699](https://github.com/mozarkai/optics-framework/pull/1699), [#1700](https://github.com/mozarkai/optics-framework/pull/1700))<br/>**Selenium and Playwright** locator and scroll fixes ([#1482](https://github.com/mozarkai/optics-framework/pull/1482), [#1487](https://github.com/mozarkai/optics-framework/pull/1487), [#1492](https://github.com/mozarkai/optics-framework/pull/1492)) | [![Merged PRs](https://img.shields.io/github/issues-search/mozarkai/optics-framework?query=author%3AMJdevs2710%20type%3Apr%20is%3Amerged&label=merged&color=E23636&labelColor=0B0F1A)](https://github.com/mozarkai/optics-framework/pulls?q=author%3AMJdevs2710+type%3Apr+is%3Amerged) |
+| **[OpenPrinting CUPS](https://github.com/OpenPrinting/cups)**<br/>The standard printing system on Linux | Fixed an `ippfind` parser bug that dropped nested expressions ([#1935](https://github.com/OpenPrinting/cups/pull/1935))<br/>Fixed `ipptool` type detection for compressed files ([#1936](https://github.com/OpenPrinting/cups/pull/1936))<br/>Added 9 missing registered media sizes ([#1937](https://github.com/OpenPrinting/cups/pull/1937))<br/>Unblocked the Linux CI build ([#1951](https://github.com/OpenPrinting/cups/pull/1951)) | [![Merged PRs](https://img.shields.io/github/issues-search/OpenPrinting/cups?query=author%3AMJdevs2710%20type%3Apr%20is%3Amerged&label=merged&color=E23636&labelColor=0B0F1A)](https://github.com/OpenPrinting/cups/pulls?q=author%3AMJdevs2710+type%3Apr+is%3Amerged) |
+| **[Kubeflow Trainer](https://github.com/kubeflow/trainer)**<br/>Distributed AI training on Kubernetes | Removed 14 stale generated models from the Python API and fixed the codegen that left them behind ([#4785](https://github.com/kubeflow/trainer/pull/4785)) | [![Merged PRs](https://img.shields.io/github/issues-search/kubeflow/trainer?query=author%3AMJdevs2710%20type%3Apr%20is%3Amerged&label=merged&color=E23636&labelColor=0B0F1A)](https://github.com/kubeflow/trainer/pulls?q=author%3AMJdevs2710+type%3Apr+is%3Amerged) |
+
+**🔦 In review**
+
+- **Kubeflow SDK:** suspend and resume training jobs ([#1151](https://github.com/kubeflow/sdk/pull/1151)), live progress, ETA and metrics ([#1144](https://github.com/kubeflow/sdk/pull/1144)), workspace snapshots ([#1148](https://github.com/kubeflow/sdk/pull/1148))
+- **Kubeflow Trainer:** skip needless reconciles on progress updates ([#4794](https://github.com/kubeflow/trainer/pull/4794))
+- **Kubeflow MCP Server:** guided training workflows as MCP prompts ([#839](https://github.com/kubeflow/mcp-server/pull/839))
+- **OpenTelemetry Collector:** keep StatefulSet revisions in the Kubernetes cluster receiver ([#54941](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/54941))
 
 ## 🗺️ Missions
 
 | Where | Role |
 |---|---|
-| **Sitepace** | Developer (current) |
+| **Sitepace** | Developer |
 | **Smowcode** | Software Development Engineer |
 | **Datalis** | Database Engineer |
 
 ## 🧰 Utility belt
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,nodejs,express&perline=7" alt="TypeScript, JavaScript, Python, React, Next.js, Node.js, Express"/>
+  <img src="https://skillicons.dev/icons?i=ts,js,python,go,c,react,nextjs,nodejs,express&perline=9" alt="TypeScript, JavaScript, Python, Go, C, React, Next.js, Node.js, Express"/>
   <br/>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,tailwind,docker,git,vercel&perline=7" alt="MySQL, Postgres, MongoDB, Tailwind, Docker, Git, Vercel"/>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,tailwind,docker,kubernetes,git,vercel&perline=9" alt="MySQL, Postgres, MongoDB, Tailwind, Docker, Kubernetes, Git, Vercel"/>
 </p>
 
 ## 🗂️ Case files
@@ -134,7 +153,6 @@ Systemic-risk simulation for financial networks.
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MJdevs2710&show_icons=true&hide_border=true&bg_color=0b0f1a&title_color=ffd43b&icon_color=e23636&text_color=c9d4f2" height="165" alt="GitHub stats"/>
   <img src="https://streak-stats.demolab.com?user=MJdevs2710&hide_border=true&background=0b0f1a&ring=e23636&fire=ffd43b&currStreakNum=ffffff&sideNums=ffd43b&currStreakLabel=ffd43b&sideLabels=c9d4f2&dates=8f9cc6&stroke=1f2a44" height="165" alt="Contribution streak"/>
 </p>
 
