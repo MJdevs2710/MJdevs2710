@@ -146,14 +146,18 @@ Systemic-risk simulation for financial networks.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MJdevs2710/MJdevs2710/arcade/pacman-contribution-graph-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MJdevs2710/MJdevs2710/arcade/pacman-contribution-graph.svg"/>
-    <img src="https://raw.githubusercontent.com/MJdevs2710/MJdevs2710/arcade/pacman-contribution-graph-dark.svg" width="100%" alt="Pac-Man eating my contribution graph"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MJdevs2710/MJdevs2710/output/isometric-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MJdevs2710/MJdevs2710/output/isometric-light.svg"/>
+    <img src="https://raw.githubusercontent.com/MJdevs2710/MJdevs2710/output/isometric-dark.svg" width="100%" alt="My contributions in the last year as a 3D graph, with totals and streaks"/>
   </picture>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=MJdevs2710&hide_border=true&background=0b0f1a&ring=e23636&fire=ffd43b&currStreakNum=ffffff&sideNums=ffd43b&currStreakLabel=ffd43b&sideLabels=c9d4f2&dates=8f9cc6&stroke=1f2a44" height="165" alt="Contribution streak"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MJdevs2710/MJdevs2710/arcade/pacman-contribution-graph-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MJdevs2710/MJdevs2710/arcade/pacman-contribution-graph.svg"/>
+    <img src="https://raw.githubusercontent.com/MJdevs2710/MJdevs2710/arcade/pacman-contribution-graph-dark.svg" width="100%" alt="Pac-Man eating my contribution graph"/>
+  </picture>
 </p>
 
 <p align="center">
